@@ -1,0 +1,12 @@
+com\mycompany\tahuwalik\model\TransaksiDetail.class
+com\mycompany\tahuwalik\view\LaporanView.class
+com\mycompany\tahuwalik\dao\MenuDAO.class
+com\mycompany\tahuwalik\view\LaporanView$2.class
+com\mycompany\tahuwalik\view\StokView.class
+com\mycompany\tahuwalik\model\Transaksi.class
+com\mycompany\tahuwalik\view\LaporanView$1.class
+com\mycompany\tahuwalik\Tahuwalik.class
+com\mycompany\tahuwalik\view\StokView$1.class
+com\mycompany\tahuwalik\dao\TransaksiDAO.class
+com\mycompany\tahuwalik\view\LaporanView$3.class
+com\mycompany\tahuwalik\util\DatabaseConnection.class
